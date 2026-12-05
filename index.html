@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oline's Social Media Portfolio — Editorial Bento Edition</title>
+  
+<!-- SEO & Social Media Preview (Open Graph) -->
+<meta name="description" content="Oline's Social Media Portfolio — Editorial Bento Media-Kit untuk UGC, Content Strategy, Reels/Videography, Case Study & Rate Card." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Oline's Social Media Portfolio — Editorial Bento Edition" />
+<meta property="og:description" content="Curated social media campaigns, vertical reels, case studies, and collaboration rate card in a modular warm-stone bento layout." />
+<meta property="og:image" content="assets/oline-hero.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts: Anton (Display), Allura (Script), Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Action Bar -->
+  <div class="floating-toolbar">
+    <button type="button" class="tool-btn" id="openAssetDrawerBtn" title="Unduh Semua Aset Gambar">
+      <span>↓ Unduh Semua Foto (4)</span>
+    </button>
+    <button type="button" class="tool-btn tool-btn--dark" id="toggleEditModeBtn" title="Edit Teks Langsung">
+      <span>✎ Mode Edit Teks</span>
+    </button>
+  </div>
+
+  <!-- Main Bento Wrapper -->
+  <main class="bento-wrapper">
+
+    <!-- =========================================================
+         ROW 1: HERO SECTION (OLINE'S SOCIAL MEDIA PORTFOLIO)
+         ========================================================= -->
+    <header class="bento-hero">
+      <nav class="hero-nav" aria-label="Navigasi Utama">
+        <a href="#work">MY WORK</a>
+        <a href="#testimonials">TESTIMONIALS</a>
+        <a href="#case-study">CASE STUDY</a>
+        <a href="#rate-card">RATE CARD</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+
+      <div class="hero-stage">
+        <!-- Script Title -->
+        <span class="hero-script" contenteditable="false">oline’s</span>
+        
+        <!-- Subtitle Right -->
+        <span class="hero-kicker" contenteditable="false">SOCIAL MEDIA</span>
+
+        <!-- Giant Split Display Title -->
+        <h1 class="hero-display" aria-label="PORTFOLIO">
+          <span class="word-left">POR</span>
+          <span class="word-spacer">TO</span>
+          <span class="word-right">FOLIO</span>
+        </h1>
+
+        <!-- Overlapping Central Portrait -->
+        <figure class="hero-portrait-frame">
+          <img
+            src="assets/oline-hero.jpg"
+            alt="Oline JKT48 Hero Portrait"
+            class="hero-portrait-img"
+            data-asset-name="oline-hero.jpg"
+            onerror="handleImgFallback(this, 'hero')"
+          />
+          <a
+            href="assets/oline-hero.jpg"
+            download="oline-jkt48-hero.jpg"
+            class="img-download-badge"
+            data-download-target="hero"
+            title="Unduh Foto Hero"
+          >↓ Download Hero</a>
+        </figure>
+
+        <!-- Bottom Left Tagline -->
+        <p class="hero-tagline" contenteditable="false">
+          Authentic storytelling that connects brands with audiences through relatable experiences &amp; creative campaigns.
+        </p>
+
+        <!-- Bottom Right Social Icons -->
+        <div class="hero-socials">
+          <a href="#contact" aria-label="YouTube" class="social-circle">▶</a>
+          <a href="#contact" aria-label="Instagram" class="social-circle">◎</a>
+          <a href="#contact" aria-label="X / Twitter" class="social-circle">𝕏</a>
+          <a href="#contact" aria-label="TikTok" class="social-circle">♪</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         ROW 2: WHO AM I (LEFT) & QUALIFICATIONS (RIGHT)
+         ========================================================= -->
+    <section class="bento-grid-2col" id="about">
+      <!-- Left Box: WHO AM I -->
+      <article class="bento-card card-charcoal who-card">
+        <div class="who-content">
+          <h2 class="section-heading text-light">WHO AM I</h2>
+          <p class="body-muted" contenteditable="false">
+            I’m <strong>Oline</strong>, a Jakarta-based Social Media Strategist &amp; Content Creator. I help lifestyle, beauty, and youth-driven brands grow through cohesive visual identity, relatable short-form storytelling, and high-converting campaigns.
+          </p>
+          <p class="body-muted" contenteditable="false">
+            I’ve elevated the digital presence of dozens of local &amp; regional brands, helping them turn casual viewers into loyal communities.
+          </p>
+
+          <!-- Metrics Row -->
+          <div class="metrics-row">
+            <div class="metric-item">
+              <strong contenteditable="false">50+</strong>
+              <span>Brand Campaigns</span>
+            </div>
+            <div class="metric-item">
+              <strong contenteditable="false">20m+</strong>
+              <span>Organic Views</span>
+            </div>
+            <div class="metric-item">
+              <strong contenteditable="false">3yrs+</strong>
+              <span>Creative Direction</span>
+            </div>
+          </div>
+
+          <!-- Brand Logos Strip -->
+          <div class="brand-strip">
+            <span>The Ordinary.</span>
+            <span>JKT48 Official</span>
+            <span>amazon</span>
+            <span>alo</span>
+          </div>
+        </div>
+
+        <div class="who-photo-col">
+          <div class="portrait-box">
+            <img
+              src="assets/oline-bio.jpg"
+              alt="Oline JKT48 Bio Portrait"
+              data-asset-name="oline-bio.jpg"
+              onerror="handleImgFallback(this, 'bio')"
+            />
+            <a
+              href="assets/oline-bio.jpg"
+              download="oline-jkt48-bio.jpg"
+              class="img-download-badge"
+              data-download-target="bio"
+            >↓ Download</a>
+          </div>
+          <span class="script-overlay">get to know me</span>
+        </div>
+      </article>
+
+      <!-- Right Box: QUALIFICATIONS -->
+      <article class="bento-card card-stone qual-card">
+        <div class="qual-left">
+          <h2 class="section-heading text-dark">QUALIFICATIONS</h2>
+          
+          <div class="certificate-preview">
+            <div class="cert-paper">
+              <span class="cert-uni">CREATIVE &amp; DIGITAL MEDIA ACADEMY</span>
+              <span class="cert-sub">Certificate of Excellence</span>
+              <strong class="cert-degree">Bachelor of Marketing &amp; Communication</strong>
+              <span class="cert-recipient">Awarded to Oline Manuel</span>
+            </div>
+            <div class="qual-mini-avatar">
+              <img
+                src="assets/oline-bio.jpg"
+                alt="Oline JKT48 Qualification Avatar"
+                onerror="handleImgFallback(this, 'bio')"
+              />
+            </div>
+          </div>
+
+          <!-- Software / Tools Icon Row -->
+          <div class="tools-icon-row">
+            <span class="tool-pill" title="CapCut Pro">✂ CapCut</span>
+            <span class="tool-pill" title="Figma UI">❖ Figma</span>
+            <span class="tool-pill" title="Instagram Insights">◈ Meta</span>
+            <span class="tool-pill" title="Canva Studio">✦ Canva</span>
+            <span class="tool-pill" title="Notion Planner">▣ Notion</span>
+          </div>
+        </div>
+
+        <div class="qual-right-pills">
+          <div class="cert-pill">Canva &amp; Visual Design Masterclass</div>
+          <div class="cert-pill">Meta &amp; TikTok Growth Strategy</div>
+          <div class="cert-pill">Short-Form Storytelling Lab</div>
+          <div class="cert-pill">Brand Identity &amp; Copywriting</div>
+        </div>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         ROW 3: MY WORK INCLUDES (LEFT) & CASE STUDY (RIGHT)
+         ========================================================= -->
+    <section class="bento-grid-2col" id="work">
+      <!-- Left Column: MY WORK INCLUDES + VIDEOGRAPHY -->
+      <div class="left-stack">
+        <article class="bento-card card-stone">
+          <h2 class="section-heading text-dark text-center">MY WORK INCLUDES</h2>
+          
+          <div class="work-grid-6">
+            <!-- Service 1 -->
+            <div class="work-item">
+              <div class="work-thumb">
+                <img src="assets/oline-reel.jpg" alt="UGC Video Oline" onerror="handleImgFallback(this, 'reel')" />
+                <a href="assets/oline-reel.jpg" download="oline-ugc-video.jpg" class="mini-dl" data-download-target="reel">↓</a>
+              </div>
+              <span class="work-tag">UGC VIDEO</span>
+              <p>Creating engaging short-form videos that feel authentic, relatable, and aligned with brand goals.</p>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="work-item">
+              <div class="work-thumb">
+                <img src="assets/oline-campaign.jpg" alt="Branding Aesthetic" onerror="handleImgFallback(this, 'campaign')" />
+                <a href="assets/oline-campaign.jpg" download="oline-branding.jpg" class="mini-dl" data-download-target="campaign">↓</a>
+              </div>
+              <span class="work-tag">BRANDING &amp; AESTHETIC</span>
+              <p>Crafting cohesive visual grids through curated color palettes, typography, and consistent styling.</p>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="work-item">
+              <div class="work-thumb">
+                <img src="assets/oline-campaign.jpg" alt="SEO Copywriting" onerror="handleImgFallback(this, 'campaign')" />
+                <a href="assets/oline-campaign.jpg" download="oline-copywriting.jpg" class="mini-dl" data-download-target="campaign">↓</a>
+              </div>
+              <span class="work-tag">SEO &amp; COPYWRITING</span>
+              <p>Writing hook-driven captions and keywords designed to boost saves, shares, and search reach.</p>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="work-item">
+              <div class="work-thumb">
+                <img src="assets/oline-bio.jpg" alt="Communication Strategy" onerror="handleImgFallback(this, 'bio')" />
+                <a href="assets/oline-bio.jpg" download="oline-strategy.jpg" class="mini-dl" data-download-target="bio">↓</a>
+              </div>
+              <span class="work-tag">COMMUNICATION STRATEGY</span>
+              <p>Developing tailored brand voice frameworks that connect deeply with Gen-Z &amp; Millennial audiences.</p>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="work-item">
+              <div class="work-thumb">
+                <img src="assets/oline-campaign.jpg" alt="Meta Ads Campaigns" onerror="handleImgFallback(this, 'campaign')" />
+                <a href="assets/oline-campaign.jpg" download="oline-ads.jpg" class="mini-dl" data-download-target="campaign">↓</a>
+              </div>
+              <span class="work-tag">META &amp; TIKTOK ADS</span>
+              <p>Optimising ad creatives and audience hooks to maximize click-through rates and conversions.</p>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="work-item">
+              <div class="work-thumb">
+                <img src="assets/oline-hero.jpg" alt="Content Planning" onerror="handleImgFallback(this, 'hero')" />
+                <a href="assets/oline-hero.jpg" download="oline-planning.jpg" class="mini-dl" data-download-target="hero">↓</a>
+              </div>
+              <span class="work-tag">CREATING &amp; PLANNING CONTENT</span>
+              <p>Producing structured 30-day content calendars to keep feeds active and community-focused.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- VIDEOGRAPHY SECTION -->
+        <article class="bento-card card-charcoal">
+          <div class="video-header">
+            <p class="video-intro">
+              Through dynamic videography and intentional pacing, I create vertical reels that feel immersive, warm, and visually compelling.
+            </p>
+            <h2 class="section-heading text-light">VIDEOGRAPHY</h2>
+          </div>
+
+          <div class="reels-grid-4">
+            <!-- Reel 1 -->
+            <div class="reel-card">
+              <div class="phone-mockup">
+                <img src="assets/oline-reel.jpg" alt="Oline GRWM Reel 01" onerror="handleImgFallback(this, 'reel')" />
+                <span class="reel-badge">0:28 • 1.4M Views</span>
+                <a href="assets/oline-reel.jpg" download="oline-reel-01.jpg" class="img-download-badge" data-download-target="reel">↓ JPG</a>
+              </div>
+              <span class="client-tag">GLOW BEAUTY ID</span>
+              <p>Morning skincare &amp; backstage prep routine with organic product placement.</p>
+            </div>
+
+            <!-- Reel 2 -->
+            <div class="reel-card">
+              <div class="phone-mockup">
+                <img src="assets/oline-hero.jpg" alt="Oline Lookbook Reel 02" onerror="handleImgFallback(this, 'hero')" />
+                <span class="reel-badge">0:19 • 980K Views</span>
+                <a href="assets/oline-hero.jpg" download="oline-reel-02.jpg" class="img-download-badge" data-download-target="hero">↓ JPG</a>
+              </div>
+              <span class="client-tag">ATELIER MONO</span>
+              <p>Minimalist capsule wardrobe styling transition in warm studio lighting.</p>
+            </div>
+
+            <!-- Reel 3 -->
+            <div class="reel-card">
+              <div class="phone-mockup">
+                <img src="assets/oline-bio.jpg" alt="Oline Lip Tint Review 03" onerror="handleImgFallback(this, 'bio')" />
+                <span class="reel-badge">0:34 • 2.1M Views</span>
+                <a href="assets/oline-bio.jpg" download="oline-reel-03.jpg" class="img-download-badge" data-download-target="bio">↓ JPG</a>
+              </div>
+              <span class="client-tag">VELVET TINT CO</span>
+              <p>Close-up wear test &amp; honest review format driving 3.8x ROAS on TikTok.</p>
+            </div>
+
+            <!-- Reel 4 -->
+            <div class="reel-card">
+              <div class="phone-mockup">
+                <img src="assets/oline-campaign.jpg" alt="Oline Daily Vlog 04" onerror="handleImgFallback(this, 'campaign')" />
+                <span class="reel-badge">0:42 • 850K Views</span>
+                <a href="assets/oline-campaign.jpg" download="oline-reel-04.jpg" class="img-download-badge" data-download-target="campaign">↓ JPG</a>
+              </div>
+              <span class="client-tag">KOFFIE STUDIO</span>
+              <p>Aesthetic day-in-the-life creative planning session with soft acoustic audio.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Right Column: CASE STUDY -->
+      <article class="bento-card card-charcoal case-study-card" id="case-study">
+        <div class="case-header">
+          <h2 class="section-heading text-light">CASE STUDY</h2>
+          <p class="case-summary">
+            Crafted a 30-day social media &amp; visual identity overhaul covering content pillars, Reels production, and campaign rollout. In 3 months, engagement grew by <strong>+120%</strong>.
+          </p>
+        </div>
+
+        <!-- Case Study Filter Tabs -->
+        <div class="case-tabs" role="tablist">
+          <button type="button" class="case-tab active" data-filter="all">ALL BLOCKS</button>
+          <button type="button" class="case-tab" data-filter="website">WEBSITE 01</button>
+          <button type="button" class="case-tab" data-filter="instagram">INSTAGRAM FEED 02</button>
+          <button type="button" class="case-tab" data-filter="video">VIDEO CONTENT 03</button>
+        </div>
+
+        <!-- Block 01: WEBSITE 01 -->
+        <div class="case-block" data-category="website">
+          <div class="case-block-grid">
+            <div class="case-text-box">
+              <p><strong>A strong brand doesn’t just look good, it speaks clearly.</strong></p>
+              <p>I audited the existing digital presence, identified gaps in visual consistency, and rebuilt the content direction from the ground up.</p>
+              <p>Every touchpoint was crafted to convert profile visitors into loyal followers and buyers.</p>
+            </div>
+            <div class="case-media-box">
+              <img src="assets/oline-campaign.jpg" alt="Website 01 Campaign Preview" onerror="handleImgFallback(this, 'campaign')" />
+              <span class="overlay-caption">your choice</span>
+              <a href="assets/oline-campaign.jpg" download="oline-case-website01.jpg" class="img-download-badge" data-download-target="campaign">↓ Unduh</a>
+            </div>
+          </div>
+          <span class="block-label">WEBSITE 01</span>
+        </div>
+
+        <!-- Block 02: INSTAGRAM FEED 02 -->
+        <div class="case-block" data-category="instagram">
+          <div class="ig-grid-wrapper">
+            <div class="ig-mini-grid">
+              <div class="ig-tile"><img src="assets/oline-hero.jpg" alt="IG 1" onerror="handleImgFallback(this, 'hero')" /></div>
+              <div class="ig-tile"><img src="assets/oline-campaign.jpg" alt="IG 2" onerror="handleImgFallback(this, 'campaign')" /></div>
+              <div class="ig-tile"><img src="assets/oline-bio.jpg" alt="IG 3" onerror="handleImgFallback(this, 'bio')" /></div>
+              <div class="ig-tile"><img src="assets/oline-reel.jpg" alt="IG 4" onerror="handleImgFallback(this, 'reel')" /></div>
+              <div class="ig-tile"><img src="assets/oline-bio.jpg" alt="IG 5" onerror="handleImgFallback(this, 'bio')" /></div>
+              <div class="ig-tile"><img src="assets/oline-hero.jpg" alt="IG 6" onerror="handleImgFallback(this, 'hero')" /></div>
+            </div>
+            <div class="case-text-box">
+              <p>I developed a 30-day content calendar built around lifestyle storytelling and cohesive warm-stone visual identity.</p>
+              <p>Resulting in an Instagram grid that feels curated, editorial, and never chaotic.</p>
+              <a href="assets/oline-campaign.jpg" download="oline-instagram-feed02.jpg" class="inline-dl-link">↓ Unduh Moodboard Feed</a>
+            </div>
+          </div>
+          <span class="block-label">INSTAGRAM FEED 02</span>
+        </div>
+
+        <!-- Block 03: VIDEO CONTENT 03 -->
+        <div class="case-block" data-category="video">
+          <span class="block-label-top">VIDEO CONTENT 03</span>
+          <div class="video-case-row">
+            <div class="case-text-box">
+              <p>Short-form video is the engine of organic growth. I scripted, directed, and delivered a series of Reels and TikToks.</p>
+              <p>Each video was styled around Oline’s warm minimalist aesthetic and optimized for watch time, shares, and saves.</p>
+            </div>
+            <div class="video-trio">
+              <div class="phone-mini">
+                <img src="assets/oline-reel.jpg" alt="Video Case 1" onerror="handleImgFallback(this, 'reel')" />
+              </div>
+              <div class="phone-mini">
+                <img src="assets/oline-hero.jpg" alt="Video Case 2" onerror="handleImgFallback(this, 'hero')" />
+              </div>
+              <div class="phone-mini">
+                <img src="assets/oline-bio.jpg" alt="Video Case 3" onerror="handleImgFallback(this, 'bio')" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         ROW 4: TESTIMONIALS, RATE CARD & CONTACT (BENTO FOOTER)
+         ========================================================= -->
+    <section class="bento-grid-3col" id="rate-card">
+      <!-- Testimonials -->
+      <article class="bento-card card-stone" id="testimonials">
+        <h2 class="section-heading text-dark">TESTIMONIALS</h2>
+        <div class="testimonial-item">
+          <p>“Oline transformed our social media feed into an editorial magazine. Engagement doubled in 6 weeks!”</p>
+          <span>— Clara Wijaya, Brand Director at Glow Beauty</span>
+        </div>
+        <div class="testimonial-item">
+          <p>“Her UGC reels feel genuinely relatable and natural. Best campaign ROI we’ve had all year.”</p>
+          <span>— Dimas Pratama, Founder of Koffie Studio</span>
+        </div>
+      </article>
+
+      <!-- Rate Card -->
+      <article class="bento-card card-charcoal">
+        <h2 class="section-heading text-light">RATE CARD</h2>
+        <ul class="rate-list">
+          <li>
+            <div>
+              <strong>UGC Video Package (3 Reels)</strong>
+              <span>Concept, scripting, filming &amp; editing</span>
+            </div>
+            <span class="price-tag">IDR 3.5M</span>
+          </li>
+          <li>
+            <div>
+              <strong>Monthly Social Media Kit</strong>
+              <span>15 Feed designs + 8 Reels + Content Calendar</span>
+            </div>
+            <span class="price-tag">IDR 6.8M</span>
+          </li>
+          <li>
+            <div>
+              <strong>Brand Ambassador / Campaign</strong>
+              <span>Custom cross-platform collaboration</span>
+            </div>
+            <span class="price-tag">Custom</span>
+          </li>
+        </ul>
+      </article>
+
+<!-- Contact -->
+      <article class="bento-card card-stone" id="contact">
+        <h2 class="section-heading text-dark">LET’S COLLABORATE</h2>
+        <form id="collabForm" class="collab-form">
+          <input type="text" id="clientName" placeholder="Nama / Brand Kamu" required />
+          <input type="email" id="clientEmail" placeholder="Email Aktif" required />
+          <select id="clientPackage">
+            <option value="UGC Video Package (IDR 3.5M)">Pilih Paket: UGC Video Package (IDR 3.5M)</option>
+            <option value="Monthly Social Media Kit (IDR 6.8M)">Pilih Paket: Monthly Social Media Kit (IDR 6.8M)</option>
+            <option value="Brand Ambassador / Campaign">Pilih Paket: Brand Ambassador / Campaign</option>
+          </select>
+          <textarea id="clientNotes" rows="2" placeholder="Ceritakan singkat kebutuhan kampanyemu..." required></textarea>
+          
+          <div class="contact-btn-group">
+            <button type="submit" data-channel="whatsapp" class="submit-btn submit-btn--wa">KIRIM VIA WHATSAPP →</button>
+            <button type="submit" data-channel="email" class="submit-btn">KIRIM VIA EMAIL →</button>
+          </div>
+        </form>
+
+        <div class="direct-contact-bar">
+          <span>Atau salin kontak:</span>
+          <button type="button" id="copyEmailBtn" class="copy-chip">📋 hello@olinemanuel.id</button>
+        </div>
+        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+      </article>
+
+  <!-- =========================================================
+       ASSET DOWNLOAD DRAWER (MODAL UNTUK UNDUH SEMUA FOTO OLINE)
+       ========================================================= -->
+  <div class="modal-backdrop" id="assetDrawer" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Galeri &amp; Link Download Foto Oline JKT48</h3>
+        <button type="button" id="closeAssetDrawerBtn" class="close-btn">✕</button>
+      </div>
+      <p class="modal-desc">
+        Klik tombol <strong>Download</strong> di bawah masing-masing foto untuk menyimpan file gambar yang sudah disesuaikan dengan palet warna portofolio ini.
+      </p>
+      <div class="asset-download-grid" id="assetDownloadGrid"></div>
+    </div>
+  </div>
+
+  <!-- External Script -->
+  <script src="script.js"></script>
+</body>
+</html>
